@@ -2,7 +2,7 @@
 
 # pgextwin
 
-pgextwin is an independent community project that publishes unofficial Windows x64 binaries for PostgreSQL extensions. The catalog covers 63 extensions (296 builds) for PostgreSQL 15–19 on Windows x64. Browse available packages on the [Website](https://pgextwin.github.io/catalog/) ([English](https://pgextwin.github.io/catalog/en/) / [日本語](https://pgextwin.github.io/catalog/ja/)), which also lists [30 not-included items](https://pgextwin.github.io/catalog/en/not-included.html).
+pgextwin is an independent community project that publishes unofficial Windows x64 binaries for PostgreSQL extensions. The catalog covers 78 extensions (347 builds) for PostgreSQL 15–19 on Windows x64. Browse available packages on the [Website](https://pgextwin.github.io/catalog/) ([English](https://pgextwin.github.io/catalog/en/) / [日本語](https://pgextwin.github.io/catalog/ja/)), which also lists [23 not-included items](https://pgextwin.github.io/catalog/en/not-included.html).
 
 ## CLI (v1.0.0)
 
@@ -30,7 +30,7 @@ pgextwin is an independent community project that publishes unofficial Windows x
 
 - [Website](https://pgextwin.github.io/catalog/) ([English](https://pgextwin.github.io/catalog/en/) / [日本語](https://pgextwin.github.io/catalog/ja/))
 - [CLI Guide](https://pgextwin.github.io/catalog/en/cli.html) ([日本語](https://pgextwin.github.io/catalog/ja/cli.html))
-- [Not-Included Items (30)](https://pgextwin.github.io/catalog/en/not-included.html) ([日本語](https://pgextwin.github.io/catalog/ja/not-included.html))
+- [Not-Included Items (23)](https://pgextwin.github.io/catalog/en/not-included.html) ([日本語](https://pgextwin.github.io/catalog/ja/not-included.html))
 - [pgextwin/build](https://github.com/pgextwin/build)
 - [pgextwin/catalog](https://github.com/pgextwin/catalog)
 - [pgextwin/scoop-pgextwin](https://github.com/pgextwin/scoop-pgextwin)
@@ -39,7 +39,7 @@ pgextwin is an independent community project that publishes unofficial Windows x
 
 # pgextwin（日本語）
 
-pgextwin は、PostgreSQL 拡張機能の非公式 Windows x64 バイナリを公開する独立したコミュニティプロジェクトです。PostgreSQL 15–19（Windows x64）向けに 63 拡張・296 枠を収録しています。収録一覧は [Website](https://pgextwin.github.io/catalog/)（[日本語](https://pgextwin.github.io/catalog/ja/) / [English](https://pgextwin.github.io/catalog/en/)）で公開しており、[非収録項目 30 件](https://pgextwin.github.io/catalog/ja/not-included.html)も Website に掲載しています。
+pgextwin は、PostgreSQL 拡張機能の非公式 Windows x64 バイナリを公開する独立したコミュニティプロジェクトです。PostgreSQL 15–19（Windows x64）向けに 78 拡張・347 枠を収録しています。収録一覧は [Website](https://pgextwin.github.io/catalog/)（[日本語](https://pgextwin.github.io/catalog/ja/) / [English](https://pgextwin.github.io/catalog/en/)）で公開しており、[非収録項目 23 件](https://pgextwin.github.io/catalog/ja/not-included.html)も Website に掲載しています。
 
 ## CLI（v1.0.0）
 
@@ -67,7 +67,7 @@ pgextwin は、PostgreSQL 拡張機能の非公式 Windows x64 バイナリを�
 
 - [Website](https://pgextwin.github.io/catalog/)（[日本語](https://pgextwin.github.io/catalog/ja/) / [English](https://pgextwin.github.io/catalog/en/)）
 - [CLI 案内](https://pgextwin.github.io/catalog/ja/cli.html)（[English](https://pgextwin.github.io/catalog/en/cli.html)）
-- [非収録項目（30 件）](https://pgextwin.github.io/catalog/ja/not-included.html)（[English](https://pgextwin.github.io/catalog/en/not-included.html)）
+- [非収録項目（23 件）](https://pgextwin.github.io/catalog/ja/not-included.html)（[English](https://pgextwin.github.io/catalog/en/not-included.html)）
 - [pgextwin/build](https://github.com/pgextwin/build)
 - [pgextwin/catalog](https://github.com/pgextwin/catalog)
 - [pgextwin/scoop-pgextwin](https://github.com/pgextwin/scoop-pgextwin)
