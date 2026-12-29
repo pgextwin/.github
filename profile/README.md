@@ -18,7 +18,6 @@ pgextwin is an independent community project that publishes unofficial Windows x
 - **Canonical repositories:**
   - [pgextwin/build](https://github.com/pgextwin/build) — Builds, recipes, and Releases
   - [pgextwin/catalog](https://github.com/pgextwin/catalog) — Catalog, website, and CLI
-- **Legacy repositories:** Earlier per-extension repositories are archived. Current distribution is maintained in `pgextwin/build` and `pgextwin/catalog`.
 - **Package managers & listings:** The Scoop bucket ([pgextwin/scoop-pgextwin](https://github.com/pgextwin/scoop-pgextwin)) is published. Submissions to winget and awesome-postgres are in progress.
 
 ## Notice & Licenses
@@ -56,7 +55,6 @@ pgextwin は、PostgreSQL 拡張機能の非公式 Windows x64 バイナリを�
 - **正本リポジトリ:**
   - [pgextwin/build](https://github.com/pgextwin/build) — ビルド・レシピ・Releases
   - [pgextwin/catalog](https://github.com/pgextwin/catalog) — カタログ・Website・CLI
-- **旧リポジトリ:** 以前の拡張別リポジトリはアーカイブ扱いです。現在の配布は `pgextwin/build` と `pgextwin/catalog` が正本です。
 - **パッケージマネージャ・掲載:** Scoop bucket（[pgextwin/scoop-pgextwin](https://github.com/pgextwin/scoop-pgextwin)）を公開しています。winget と awesome-postgres へは提出中です。
 
 ## 注意事項とライセンス
